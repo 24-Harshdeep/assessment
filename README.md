@@ -1,73 +1,115 @@
-**Figma Clone — Project Overview**
+````md
+# Figma Clone — Static Frontend Project
 
-Brief
-- Minimal static prototype that reproduces a Figma hero + content layout. The project contains a 5-slide hero carousel with desktop and mobile frames. The visual appearance and JavaScript behavior were preserved while moving styles and scripts to separate files.
+## Overview
+This project is a static frontend prototype created from a Figma design.
 
-Folder / File structure
+It includes:
+- A responsive hero section
+- 5-slide carousel
+- Desktop and mobile layouts
+- Separate HTML, CSS, and JavaScript files
 
-- `/` — project root
-	- `index.html` — main HTML page (loads `style.css` and `script.js`).
-	- `style.css` — extracted stylesheet (all original styles moved here).
-	- `script.js` — extracted JavaScript (slider logic, controls, pagination).
-	- `README.md` — this file.
-
-Quick start
-
-1. Open the file `index.html` in any modern browser (double-click it).
-2. Or serve the folder using a simple static server (recommended for consistent behaviour):
-
-```bash
-cd /path/to/assessment
-python3 -m http.server 8000
-# then open http://localhost:8000 in your browser
-```
-
-Notes for maintainers
-- Appearance and functionality: No behavioral or visual changes were introduced — only file splitting.
-- Slider settings: `slideCount` lives in `script.js` — change to add/remove slides.
-- Styling: Update `style.css` to tweak layout, spacing, responsive breakpoints.
-- Accessibility: Controls include `aria-label` attributes; further improvements (keyboard focus states, screen reader announcements) can be added.
-
-Troubleshooting
-- If styles or JS appear missing, confirm that `index.html`, `style.css`, and `script.js` remain in the same directory and that the browser is loading them (open DevTools → Network/Console).
-
-Potential next steps
-- Add touch-swipe support for mobile (JS).
-- Add optional autoplay with pause-on-hover.
-- Improve ARIA live region updates when slide changes.
-
-If you'd like, I can add a tiny `package.json` and an npm script to run a static server, or enable touch-swipe and autoplay next. Tell me which you prefer.
+The goal of this project was to recreate the original Figma design while keeping the layout clean, responsive, and visually accurate.
 
 ---
 
-Plain-language README (for non-developers)
+## Project Structure
 
-What this is
-- A small, local web page that shows a big “hero” area that you can slide left and right through five different pages. There are two versions: a large desktop view and a smaller phone-style view.
+```bash
+assessment/
+│
+├── index.html      # Main webpage
+├── style.css       # Styling and responsive design
+├── script.js       # Slider functionality
+└── README.md       # Project documentation
+````
 
-How to open it (the easiest way)
-1. Find the `index.html` file in this folder.
-2. Double-click `index.html` to open it in your web browser (Chrome, Firefox, Edge, Safari).
+---
 
-How to open it (if double-click doesn't work)
-1. Open a command prompt or terminal.
-2. Change directory to this folder, then run:
+## How to Run the Project
+
+### Option 1 — Open Directly
+
+1. Download or clone the project
+2. Open the folder
+3. Double-click `index.html`
+
+The project will open in your browser.
+
+---
+
+### Option 2 — Run Using Local Server (Recommended)
+
+Open terminal inside the project folder and run:
 
 ```bash
 python3 -m http.server 8000
-# Open http://localhost:8000 in your browser
 ```
 
-What each file is (simple)
-- `index.html` — the page you open in the browser.
-- `style.css` — all the look-and-feel (colors, sizes, spacing).
-- `script.js` — makes the slider work when you click arrows or dots.
+Then open:
 
-If something doesn't look right
-- Make sure all three files (`index.html`, `style.css`, `script.js`) are in the same folder.
-- Open your browser's developer console (usually F12) and check for errors under the Console or Network tabs — I can help read them.
+```bash
+http://localhost:8000
+```
 
-If you want changes but don't code
-- Tell me what you'd like: different text, colors, larger buttons, autoplay, or swipe support for phones — I can change it and keep everything working.
+in your browser.
 
-Would you like me to add one-click preview (a simple dev server) or add swipe support next? Reply with which one you prefer.
+---
+
+## Features
+
+* Responsive design
+* Hero carousel slider
+* Navigation controls
+* Pagination dots
+* Mobile-friendly layout
+* Clean file separation
+
+---
+
+## Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript (Vanilla JS)
+
+---
+
+## Notes
+
+* All styling is inside `style.css`
+* All slider functionality is inside `script.js`
+* No frameworks or libraries were used
+* Original design behavior and appearance were preserved
+
+---
+
+## Future Improvements
+
+Possible enhancements:
+
+* Touch swipe support for mobile
+* Autoplay slider
+* Keyboard navigation
+* Better accessibility support
+* Animation improvements
+
+---
+
+## Troubleshooting
+
+If styles or JavaScript are not loading:
+
+* Make sure `index.html`, `style.css`, and `script.js` are in the same folder
+* Open browser Developer Tools (`F12`) and check the Console for errors
+
+---
+
+## Author
+
+Harshdeep Kaur
+BCA Student | Frontend Developer | Full Stack Learner
+
+```
+```
